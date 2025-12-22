@@ -1,5 +1,6 @@
 {
     "words": [
+        "cmdk",
         "deepseek",
         "firefox",
         "geist",
@@ -9,6 +10,10 @@
         "postgres",
         "postgresql",
         "shadcn",
-        "viewports"
+        "shiki",
+        "streamdown",
+        "tokenlens",
+        "viewports",
+        "xyflow"
     ]
 }
